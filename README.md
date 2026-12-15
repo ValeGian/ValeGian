@@ -13,7 +13,6 @@ what ships.
   [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM/pull/23740) (in review).
 - **[vLLM Speculators](https://github.com/vllm-project/speculators/pull/1556)**: Muon under FSDP2 runs Newton-Schulz
   on whole weight matrices instead of their shards, for up to 1.9× faster training steps (merged).
-- <!-- open-source-recap -->[3 merged pull requests in SpecForge, speculators and transformers.](https://github.com/search?q=author%3AValeGian%20is%3Apr%20is%3Amerged%20is%3Apublic%20-user%3AValeGian%20-org%3Atranslated%20-repo%3Aalmogtavor%2Fvllm&type=pullrequests)<!-- /open-source-recap -->
 
 **Side projects**
 
