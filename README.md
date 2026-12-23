@@ -5,13 +5,11 @@ on NVIDIA Hopper and Blackwell GPUs, and the benchmarks that decide what ships.
 
 **Selected open-source work**
 
-- [Hugging Face Transformers](https://github.com/huggingface/transformers) ·
-  **[Lara Mini, featured in v5.24.0](https://github.com/huggingface/transformers/pull/50819)**: I'm part of the core team
-  behind Translated's open MoE base model, state of the art in its size class
-  ([model](https://huggingface.co/translated/Lara-4-Mini-Base), [report](https://arxiv.org/abs/2611.16956)). Also
-  merged in [vLLM](https://github.com/vllm-project/vllm/pull/67978); ports to
-  [SGLang](https://github.com/sgl-project/sglang/pull/57027) and [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM/pull/23740)
-  are in review.
+- [Lara Mini](https://huggingface.co/translated/Lara-4-Mini-Base) · **Translated's open MoE base model, state of the art
+  in its size class**: I'm part of the core team ([report](https://arxiv.org/abs/2611.16956)). Merged in
+  [Hugging Face Transformers](https://github.com/huggingface/transformers/pull/50819) (v5.24.0) and
+  [vLLM](https://github.com/vllm-project/vllm/pull/67978); in review in
+  [SGLang](https://github.com/sgl-project/sglang/pull/57027) and [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM/pull/23740).
 - [vLLM](https://github.com/vllm-project/vllm) ·
   **[Up to 2.2× faster Qwen4 speculative decoding](https://github.com/vllm-project/vllm/pull/75056)**: linear-attention
   prefill left NaN in a KV-cache page that sliding-window layers read. Fixing it gives back over 4× the draft
