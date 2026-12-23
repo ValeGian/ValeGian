@@ -11,12 +11,11 @@ what ships.
   v5.24.0), and to [vLLM](https://github.com/vllm-project/vllm/pull/67978),
   [SGLang](https://github.com/sgl-project/sglang/pull/57027) and
   [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM/pull/23740) (in review).
-- **[vLLM Speculators](https://github.com/vllm-project/speculators/pull/1556)**: Muon under FSDP2 runs Newton-Schulz
-  on whole weight matrices instead of their shards, for up to 1.9× faster training steps (merged).
-- **[vLLM](https://github.com/vllm-project/vllm/pull/75056)**: linear-attention prefill left NaN in a KV-cache page
-  that sliding-window layers read. The fix restores Qwen4 + DFlash2 speculative decoding (over 4× the draft
-  acceptance, up to 2.2× faster decoding on affected prompts) and stops Lara Mini from producing NaN on Ampere GPUs
-  (merged).
+- **Up to 2.2× faster Qwen4 speculative decoding** in [vLLM](https://github.com/vllm-project/vllm/pull/75056) (merged):
+  linear-attention prefill left NaN in a KV-cache page that sliding-window layers read. Fixed, it gives back over 4×
+  the draft acceptance on affected prompts and stops Lara Mini from producing NaN on Ampere GPUs.
+- **Up to 1.9× faster draft-model training** in [vLLM Speculators](https://github.com/vllm-project/speculators/pull/1556)
+  (merged): Muon under FSDP2 runs Newton-Schulz on whole weight matrices instead of their shards.
 
 **Side projects**
 
