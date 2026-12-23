@@ -3,7 +3,7 @@ translation service, and lead the team around it. Day to day: vLLM internals, sp
 DSpark, DFlash2), low-precision inference (FP8, NVFP4) with quantization-aware training and distillation (QAT, QAD)
 on NVIDIA Hopper and Blackwell GPUs, and the benchmarks that decide what ships.
 
-**Open source**
+**Selected open-source work**
 
 - [Hugging Face Transformers](https://github.com/huggingface/transformers) ·
   **[Lara Mini, featured in v5.24.0](https://github.com/huggingface/transformers/pull/50819)**: I'm part of the core team
